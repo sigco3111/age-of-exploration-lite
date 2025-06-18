@@ -1,0 +1,24 @@
+{
+  "name": "대항해시대-lite",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run generate-favicons && vite build",
+    "preview": "vite preview",
+    "generate-favicons": "node scripts/generate-favicons.js"
+  },
+  "dependencies": {
+    "@google/genai": "latest",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/sharp": "^0.31.1",
+    "sharp": "^0.34.2",
+    "typescript": "~5.7.2",
+    "vite": "^6.2.0"
+  }
+}

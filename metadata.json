@@ -1,0 +1,6 @@
+{
+  "name": "대항해시대 Lite",
+  "description": "React와 Tailwind CSS로 제작된 게임으로, 플레이어는 대항해시대에 탐험, 교역, 다양한 이벤트를 경험합니다. Gemini API를 통해 동적으로 항구 설명이 생성됩니다.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
