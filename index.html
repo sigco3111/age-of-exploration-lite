@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>대항해시대 Lite</title>
+  
+  <!-- 파비콘 설정 - 다양한 크기와 디바이스 지원 -->
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon-fwFEtgFs.svg">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16-hz861O3K.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32-CieIj3NM.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48-DFtrEHc5.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96x96-B7pL2LvR.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192-Cn5z1m-m.png">
+  <link rel="shortcut icon" href="/assets/favicon-tqQr1Wyn.ico">
+  
+  <!-- Apple 디바이스 지원 -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon-Bgzf0ASW.png">
+  
+  <!-- PWA 매니페스트 -->
+  <meta name="theme-color" content="#3B82F6">
+  <meta name="msapplication-TileColor" content="#3B82F6">
+  <meta name="msapplication-TileImage" content="/assets/favicon-152x152-B8gir4li.png">
+  
+  <!-- 메타데이터 -->
+  <meta name="application-name" content="대항해시대 Lite">
+  <meta name="description" content="웹 기반 탐험 및 교역 시뮬레이션 게임. 대항해시대의 선장이 되어 미지의 바다를 탐험하고 부를 쌓으세요.">
+  <meta name="keywords" content="대항해시대, 탐험, 교역, 게임, 시뮬레이션, 바다, 항해">
+  
+  <!-- PWA 매니페스트 링크 -->
+  <link rel="manifest" href="/assets/manifest-AB4FIzzH.json">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Noto+Serif+KR:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Serif KR', 'Georgia', serif;
+      background-image: linear-gradient(to bottom, #0F172A, #0A101C);
+      min-height: 100vh;
+    }
+    .font-cinzel {
+        font-family: 'Cinzel Decorative', cursive;
+    }
+    /* Subtle Scrollbar Styling for Webkit Browsers */
+    ::-webkit-scrollbar {
+      width: 8px; /* For vertical scrollbars */
+      height: 8px; /* For horizontal scrollbars */
+    }
+    ::-webkit-scrollbar-track {
+      background: #1e293b; /* slate-800 or similar */
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #FBBF24; /* amber-500 or similar */
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #F59E0B; /* amber-600 or similar */
+    }
+  </style>
+
+<link rel="stylesheet" href="/index.css">
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.1.0/",
+    "react": "https://esm.sh/react@^19.1.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.1.0/",
+    "@google/genai": "https://esm.sh/@google/genai"
+  }
+}
+</script>
+  <script type="module" crossorigin src="/assets/index-mR7OuNCY.js"></script>
+</head>
+<body class="text-amber-50">
+  <div id="root"></div>
+</body>
+</html>
