@@ -2,7 +2,11 @@
 
 대항해시대2의 영향을 받아 제작된 웹 기반 탐험 및 교역 시뮬레이션 게임입니다. 플레이어는 대항해시대의 선장이 되어 미지의 바다를 탐험하고, 다양한 항구와 교역하며 부를 쌓고, 여러 도전적인 이벤트에 직면하게 됩니다. 
 
-실행 주소 : https://dev-canvas-pi.vercel.app/
+라이브 데모 : https://sigco3111.github.io/age-of-exploration-lite/
+
+[![Live](https://img.shields.io/badge/Live-GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://sigco3111.github.io/age-of-exploration-lite/)
+
+> **호스팅 이력**: 본 프로젝트는 Vercel에서 운영되었으나 2026-08에 GitHub Pages로 전환했습니다. README 일부 본문/뱃지에서 Vercel 흔적이 남아있을 수 있으나 공식 라이브 데모는 위 Pages URL입니다.
 
 ## 목차
 
